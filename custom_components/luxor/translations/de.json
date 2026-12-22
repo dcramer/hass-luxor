@@ -1,0 +1,18 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "title": "Luxor",
+                "description": "Integration für das Luxor-Beleuchtungssystem von FX Luminaire.",
+                "data": {
+                    "host": "Host",
+                    "group_interval": "Aktualisierungsintervall für Leuchten (Sekunden)",
+                    "theme_interval": "Aktualisierungsintervall für Szenen (Sekunden)"
+                }
+            }
+        },
+        "error": {
+            "host": "Verbindung zum Controller fehlgeschlagen."
+        }
+    }
+}
